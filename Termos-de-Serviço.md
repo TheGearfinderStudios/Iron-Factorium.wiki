@@ -1,4 +1,7 @@
 Termos de Serviço
+
+***
+
 Última atualização: 23/10/2026
 1. Sobre o serviço. O Iron Factorium - Painel é uma Activity do Discord mantida por Gearfinder Studios para a comunidade do servidor de Minecraft Iron Factorium. Ele exibe informações sociais dos jogadores a partir da conta do Discord vinculada ao perfil do jogo.
 2. Aceitação. Ao abrir ou usar o painel, você concorda com estes Termos e com a nossa Política de Privacidade. Se não concordar, não use o painel.
